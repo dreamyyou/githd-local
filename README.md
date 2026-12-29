@@ -101,7 +101,7 @@ _Press F1_ and type or select `Preferences: Open Workspace Settings` or `Prefere
 
 ## License
 
-[MIT](https://raw.githubusercontent.com/huizhougit/githd/master/LICENSE)
+Chen Weiqi's changes in GitHD Local are licensed under [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/dreamyyou/githd-local/blob/master/LICENSE). The original [GitHD](https://github.com/huizhougit/githd) code remains under the MIT License.
 
 ## Thanks
 
